@@ -47,6 +47,7 @@ OpenCore EFI folder for running macOS Sonoma, Sequoia and Tahoe on the Fujitsu E
 **Model**       | [Fujitsu Esprimo Q958](https://www.fujitsu.com/id/products/computing/pc/ap/desktops/esprimo-q958/)
 **Formfactor**  | Small Form Factor (Mini-PC)
 **Chipset**     | [Intel Q370](https://www.intel.com/content/www/us/en/products/sku/133282/intel-q370-chipset/specifications.html)
+**BIOS**        | [R1.40.0](https://support.ts.fujitsu.com/IndexDownload.asp?lng=de&OpenTab=) (10/05/2026)
 **CPU**         | Intel Core [i7-9700T](https://www.intel.com/content/www/us/en/products/sku/191048/intel-core-i79700t-processor-12m-cache-up-to-4-30-ghz/specifications.html) (Coffee Lake, delidded) <br> Device-ID: `3E98`
 **GPU**         | Intel UHD Graphics 630 
 **RAM**         | 32 GB DDR4 (2666 MHz)
@@ -55,7 +56,6 @@ OpenCore EFI folder for running macOS Sonoma, Sequoia and Tahoe on the Fujitsu E
 **WiFi/BT**     | [Intel® Wireless-AC 9260](https://www.intel.de/content/www/de/de/products/sku/99445/intel-wirelessac-9260/specifications.html) 160MHz <ul> <li> WiFi Firmware: `iwm-9260-46` <li> BT Firmware: <ul><li>`ibt-18-16-1.sfi` <li>`ibt-18-16-1.ddc`
 **Sound**       | Realtek ALC671 (Layout-ID: 16)
 **I/O**         | Serial Port (DE-9, disabled)
-**BIOS**        | [R1.40.0](https://support.ts.fujitsu.com/IndexDownload.asp?lng=de&OpenTab=) (10/05/2026)
 **SMBIOS**      | `iMac19,1` 
 **Support Files** | [Downloads for Esprimo Q958](https://support.ts.fujitsu.com/IndexDownload.asp?lng=en&OpenTab=)
 
